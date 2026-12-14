@@ -1,0 +1,14 @@
+boost converter: 5.00 V -> 12.00 V at 1.00 A, 100.00 kHz
+duty cycle D          : 0.5833
+inductance L          : 40.51 uH
+capacitance C         : 48.61 uF
+inductor current      : avg 2.400 A, ripple 0.720 A pp, peak 2.760 A, valley 2.040 A, rms 2.409 A
+output ripple         : 147.60 mV pp total (120.00 mV capacitive + 27.60 mV ESR est.)
+conduction mode       : CCM (Lcrit 6.08 uH, critical iout 0.150 A)
+switch stress         : 12.00 V blocking, peak 2.760 A, rms 1.840 A
+rectifier             : avg 1.000 A, rms 1.555 A
+capacitor rms current : 1.183 A
+input avg current     : 2.400 A
+losses                : switch cond 0.068 W, rectifier 0.474 W, inductor 0.174 W, capacitor 0.0140 W, switching 0.072 W, total 0.802 W
+efficiency            : 93.74%  (Pout 12.00 W, Pin 12.80 W)
+with synchronous rectifier: efficiency 96.96% (rectifier loss 0.048 W)

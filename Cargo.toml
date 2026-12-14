@@ -1,0 +1,13 @@
+[package]
+name = "dc-dc-converter-sim"
+version = "0.1.0"
+edition = "2021"
+description = "Buck, boost, and buck-boost DC-DC converter design equations, switched time-domain simulation, loss/efficiency model, and component-selection sweeps in std-only Rust"
+license = "MIT"
+keywords = ["dc-dc-converter", "buck-converter", "boost-converter", "power-electronics", "simulation"]
+categories = ["science", "command-line-utilities"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3

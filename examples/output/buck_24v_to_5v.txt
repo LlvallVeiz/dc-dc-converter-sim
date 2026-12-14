@@ -1,0 +1,15 @@
+buck converter: 24.00 V -> 5.00 V at 2.00 A, 100.00 kHz
+duty cycle D          : 0.2083
+inductance L          : 65.97 uH
+capacitance C         : 15.00 uF
+inductor current      : avg 2.000 A, ripple 0.600 A pp, peak 2.300 A, valley 1.700 A, rms 2.007 A
+output ripple         : 56.00 mV pp total (50.00 mV capacitive + 6.00 mV ESR est.)
+conduction mode       : CCM (Lcrit 9.90 uH, critical iout 0.300 A)
+switch stress         : 24.00 V blocking, peak 2.300 A, rms 0.916 A
+rectifier             : avg 1.583 A, rms 1.786 A
+capacitor rms current : 0.173 A
+input avg current     : 0.417 A
+losses                : switch cond 0.017 W, rectifier 0.744 W, inductor 0.121 W, capacitor 0.0003 W, switching 0.120 W, total 1.002 W
+efficiency            : 90.89%  (Pout 10.00 W, Pin 11.00 W)
+E24 selection: L 68 uH, C 15 uF -> ripple 0.582 A pp
+switched sim (final cycle): mean vout 5.0000 V, ripple 50.1 mV pp, mean iL 2.0000 A, ripple 0.6008 A pp, mode CCM

@@ -1,0 +1,5 @@
+12 V -> 5 V / 1 A at 100 kHz, ripple ratio 0.3, v-ripple target 50 mV
+topology        duty           L           C     IL avg   V stress      eff.
+buck          0.4167    97.22 uH     7.50 uF    1.000 A     12.0 V    93.68%
+boost        not applicable: boost converter needs vout > vin (got vin=12 V, vout=5 V)
+buck-boost    0.2941    83.04 uH    58.82 uF    1.417 A     17.0 V    89.27%
